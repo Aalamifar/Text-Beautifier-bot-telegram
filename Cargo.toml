@@ -1,0 +1,21 @@
+[package]
+name = "text-beautifier-bot"
+version = "0.1.0"
+edition = "2024"
+description = "Telegram bot for building and sending Rich Messages (Bot API 10.1)"
+authors = ["Aalamifar"]
+license = "MIT"
+repository = "https://github.com/Aalamifar/Text-Beautifier-bot-telegram"
+readme = "README.md"
+keywords = ["telegram", "bot", "rich-message", "rust"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "multipart"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dotenv = "0.15"
+log = "0.4"
+env_logger = "0.11"
+anyhow = "1"
